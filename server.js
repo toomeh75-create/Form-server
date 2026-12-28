@@ -19,7 +19,6 @@ const VAPID_PRIVATE_KEY = 'UUxI4O8-FbRouAevSmBQ6o18hgE4nSG3qwvJTfKc-ls';
 const VAPID_EMAIL       = 'toomeh75@gmail.com'; // <-- CHANGE TO YOUR EMAIL
 // =============================
 
-webPush.setVapidDetails(VAPID_EMAIL, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY);
 
 let submissions = [];
 let pushSubscriptions = [];
