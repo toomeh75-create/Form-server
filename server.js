@@ -22,8 +22,8 @@ const VAPID_EMAIL       = 'mailto:toomeh75@gmail.com';
 webPush.setVapidDetails(VAPID_EMAIL, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY);
 
 // ===== TELEGRAM =====
-const TELEGRAM_BOT_TOKEN = '9261611580:AAHb3VMHgO0ly8qPetz8igxr5uzZfDlNB_I';
-const TELEGRAM_CHAT_ID   = '6762656724';
+const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN;
+const TELEGRAM_CHAT_ID   = process.env.TELEGRAM_CHAT_ID;
 
 async function sendTelegramAlert(entry) {
   const text = `📞 INCOMING SUBMISSION\n${entry.firstName} ${entry.lastName}\nTime: ${new Date(entry.timestamp).toLocaleString()}`;
